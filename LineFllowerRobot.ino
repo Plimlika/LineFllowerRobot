@@ -78,6 +78,6 @@ void loop() {
     turnRight();
   }
   else {
-    stopRobot();   // หรือจะเปลี่ยนเป็นหมุนหาเส้นก็ได้
+    stopRobot();
   }
 }
